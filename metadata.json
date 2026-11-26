@@ -1,0 +1,6 @@
+{
+  "name": "Lumen & Leaf: The Last Little Gardener",
+  "description": "A cozy 3D isometric adventure game where you restore forgotten floating gardens, discover rare seeds, and bring a miniature world back to life with Light Bloom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
